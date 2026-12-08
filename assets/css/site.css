@@ -199,6 +199,15 @@ nav.main-nav a[aria-current="page"]::after { width: 100%; }
 }
 .hero-dates .d + .d { margin-left: 2rem; }
 .hero-dates strong { color: var(--pure-white); }
+.hero-note {
+    margin-top: 1.8rem;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #e2e8f0;
+}
+.hero-note .d { display: block; }
+.hero-note strong { color: var(--pure-white); }
+.hero-note a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 
 /* --- STATS --- */
 .stats { background: var(--pure-white); padding: 4.5rem 0; border-bottom: 1px solid var(--rule); }
